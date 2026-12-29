@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "blockphone",
+  "version": "1.0.0",
+  "name": "BlockPhone",
+  "description": "A 3D phone with voice calls (Simple Voice Chat), multiplayer Snake and Pong.",
+  "icon": "assets/blockphone/icon.png",
+  "environment": "*",
+  "license": "MIT",
+  "entrypoints": {
+    "main": ["dev.blockphone.BlockPhone"],
+    "client": ["dev.blockphone.client.BlockPhoneClient"],
+    "voicechat": ["dev.blockphone.voice.VoiceBridge"]
+  },
+  "mixins": ["blockphone.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}
